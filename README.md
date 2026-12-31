@@ -10,8 +10,8 @@
 
 | Nội dung | Thông tin |
 | --- | --- |
-| Ứng dụng Android | **v0.2.0-alpha.36** |
-| Dữ liệu Việt hóa | **R65 / 3.8.17** (bản Tên Anh, đồng bộ với PC v3.0.29) |
+| Ứng dụng Android | **v0.2.0-alpha.37** |
+| Dữ liệu Việt hóa | **R66 / 4.0.12** (bản Tên Anh, đồng bộ với PC v3.0.32) |
 | Yêu cầu | Android **10 trở lên**, có **Shizuku** đang chạy |
 
 ## Cách cài đặt
@@ -25,7 +25,7 @@ Có thể cài đè APK mới trực tiếp lên bản alpha cũ cùng chữ ký
 
 ## Lưu ý
 
-- Gói Hán-Việt cho R65 chưa phát hành.
+- Gói Hán-Việt cho R66 chưa phát hành.
 - Bản Android phát hành theo nhánh riêng so với bản PC.
 
 ## Hỗ trợ
